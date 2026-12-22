@@ -26,8 +26,11 @@
     "node": "20"
   },
   "browserslist": [
-  "last 2 versions",
-  "not dead",
-  "not ie 11"
-]
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "dependencies": {
+    "dayjs": "1.11.23"
+  }
 }
